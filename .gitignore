@@ -1,0 +1,11 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+# site/ はビルド生成物(GitHub Actionsが毎回作り直す)
+site/
+tools/.freshness_state.json
+tools/check_freshness.log
+tools/public_direction.log
+
+# Bloomberg由来のデータと、その加工結果(契約上、公開不可)
+private/

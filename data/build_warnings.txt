@@ -1,0 +1,2 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+SPX section failed: 403 Client Error: Forbidden for url: https://cdn-api.cboe.com/api/global/delayed_quotes/options/_SPX.json

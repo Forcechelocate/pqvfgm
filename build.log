@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/runner/work/nk225-option-site/nk225-option-site/pipeline/build.py", line 4447, in <module>
+    main()
+  File "/home/runner/work/nk225-option-site/nk225-option-site/pipeline/build.py", line 3979, in main
+    files = jpx.discover_files()
+            ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/nk225-option-site/nk225-option-site/pipeline/jpx.py", line 40, in discover_files
+    raise RuntimeError(f"JPX page layout changed? missing: {missing}")
+RuntimeError: JPX page layout changed? missing: {'whole_day'}
